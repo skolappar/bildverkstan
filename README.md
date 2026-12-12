@@ -1,5 +1,34 @@
 # Bildverkstan
 
+Bildverkstan is a learning app for children on [Skolappar](https://www.skolappar.org).
+
+## Play it
+
+**https://bildverkstan.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
+In the catalogue: https://www.skolappar.org/app/bildverkstan
+
+> Bygg en bild som följer en kompositionsregel: spegelvänd kring mitten, största formen i mitten, tre lika på rad med rött mot blått. Bild åk 7–9.
+
+## About Skolappar
+
+[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
+children, made by parents who build apps for their own children with their AI agents. The apps are open
+source: free to play, free to share and free to build on.
+
+## Build your own
+
+Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
+build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
+
+Publish the app wherever you like:
+
+- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
+  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
+  pictures in Skolappar's style and AI of its own.
+- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
+
+## About this app
+
 Bygg en bild som följer en kompositionsregel: spegelvänd kring mitten, största formen i mitten, tre lika på rad med rött mot blått. Bild åk 7–9.
 
 ![Bildverkstan](public/kort.png)
@@ -47,3 +76,11 @@ Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https:
 ## Licens
 
 Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
+
+## Verify
+
+`node verify.cjs` – runs the app's own checks.
+
+## License
+
+MIT – free to use, share and change. See [LICENSE](LICENSE).
