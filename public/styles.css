@@ -222,6 +222,12 @@ h1 { margin: 6px 0 4px; font-size: clamp(30px, 5vw, 44px); color: var(--accent);
   .squeeze { min-width: 56px; min-height: 48px; }
   #fragText { font-size: 19px; }
 }
+/* narrow phones: form and colour on a row each, so no swatch is cut off */
+@media (orientation: portrait) and (max-width: 520px) {
+  #lada { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 10px; }
+  #lada > div { min-width: 0; }
+  .squeeze { min-width: 0; min-height: 46px; }
+}
 @media (max-width: 420px) {
   #krav li { font-size: 15px; padding: 5px 10px; }
   #fragText { font-size: 18px; }
